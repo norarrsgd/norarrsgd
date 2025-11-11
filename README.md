@@ -1,16 +1,12 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="300"/>
-</div>
-
 <div id="badges" align="center">
   <a href="https://kuromukira.github.io/resume/">
     <img src="https://img.shields.io/badge/Resume-gray?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
   </a>
-  <a href="https://www.linkedin.com/in/norgelera/">
+  <a href="https://www.linkedin.com/in/norarrsgd/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
   <a href="https://www.nuget.org/profiles/kuromukira">
-    <img src="https://img.shields.io/badge/NuGet-blue?style=for-the-badge&logo=nuget&logoColor=white" alt="Twitter Badge"/>
+    <img src="https://img.shields.io/badge/NuGet-blue?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet Badge"/>
   </a>
 </div>
 
@@ -28,7 +24,6 @@ Every developer is equiped with a variety of tools and technology stack to get t
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" **alt="Git" width="40" height="40"/>
   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" title="Dart" alt="Dart" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" title="Flutter" alt="Flutter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" title="MsSQL"  alt="MySQL" width="40" height="40"/>&nbsp;
