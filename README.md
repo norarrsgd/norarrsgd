@@ -1,5 +1,5 @@
 <div id="badges" align="center">
-  <a href="https://kuromukira.github.io/resume/">
+  <a href="https://norarrsgd.github.io/resume/">
     <img src="https://img.shields.io/badge/Resume-gray?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
   </a>
   <a href="https://www.linkedin.com/in/norarrsgd/">
@@ -11,7 +11,7 @@
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=kuromukira&style=flat-square&color=blue" alt=""/>
+  <img src="https://komarev.com/ghpvc/?username=norarrsgd&style=flat-square&color=blue" alt=""/>
 </div>
 
 ---
@@ -36,6 +36,6 @@ Every developer is equiped with a variety of tools and technology stack to get t
 Below are my GitHub Stats, if it matters to you.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kuromukira&count_private=true&theme=dark">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=kuromukira&theme=dark&date_format=j%20M%5B%20Y%5D" />
+  <img src="https://github-readme-stats.vercel.app/api?username=norarrsgd&count_private=true&theme=dark">
+  <img src="http://github-readme-streak-stats.herokuapp.com?user=norarrsgd&theme=dark&date_format=j%20M%5B%20Y%5D" />
 </div>
