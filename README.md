@@ -33,11 +33,3 @@ Every developer is equiped with a variety of tools and technology stack to get t
   <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width=40 height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/jetbrains/jetbrains-original.svg" title="JetBrains" alt="JetBrains" width=40 height="40"/>
 </div>
-
----
-Below are my GitHub Stats, if it matters to you.
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=norarrsgd&count_private=true&theme=dark">
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=norarrsgd&theme=dark&date_format=j%20M%5B%20Y%5D" />
-</div>
